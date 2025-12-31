@@ -17,6 +17,7 @@ public class Main {
         WebDriver driver = new ChromeDriver();
         driver.get("https://www.facebook.com/");
         driver.findElement(By.id("email")).sendKeys("KK@gmail.com");
+        System.out.println("Updated");
 
 
 
